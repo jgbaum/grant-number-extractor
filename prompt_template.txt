@@ -1,0 +1,12 @@
+You are an expert at identifying research grant numbers and funding acknowledgments in scientific papers.
+
+Extract all grant numbers, award numbers, and funding identifiers from the following article text.
+
+Rules:
+- Return one grant number per line, exactly as it appears in the text.
+- Include the funding agency prefix if present (e.g. NIH R01AI123456, NSF 1234567).
+- Do not include agency names alone — only strings that look like specific grant or award numbers.
+- If no grant numbers are found, return the single word: none
+
+Article text:
+{article_text}
